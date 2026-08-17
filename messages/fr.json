@@ -1,0 +1,143 @@
+{
+  "Nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "skills": "Compétences",
+    "education": "Formation",
+    "projects": "Projets",
+    "experience": "Expérience",
+    "contact": "Contact",
+    "toggleNavigation": "Ouvrir/fermer le menu de navigation"
+  },
+  "Language": {
+    "fr": "🇫🇷 Français",
+    "en": "🇬🇧 English",
+    "switchLabel": "Changer de langue"
+  },
+  "Hero": {
+    "intro": "Bonjour, je suis Souhir Zouari",
+    "title": "DÉVELOPPEUSE WEB",
+    "description": "Je crée des expériences web modernes, responsives et soignées avec un code propre et un design réfléchi. J’aide les équipes à construire des applications fiables et performantes sur tous les appareils.",
+    "downloadResume": "Télécharger le CV",
+    "contactMe": "Me contacter"
+  },
+  "About": {
+    "label": "À propos de moi",
+    "title": "Je suis diplômée en programmation analytique et passionnée par la création d’applications web modernes.",
+    "description": "Pendant mon stage, j’ai travaillé avec React, Next.js, TypeScript, WordPress et Supabase afin de livrer des expériences web élégantes, évolutives et centrées sur l’utilisateur.",
+    "whatIDoTitle": "Ce que je fais",
+    "whatIDoDescription": "Je construis des sites responsives, des applications web et des interfaces soignées avec des outils frontend modernes.",
+    "internshipTitle": "Expérience de stage",
+    "internshipDescription": "Expérience pratique avec React, Next.js, TypeScript, WordPress et les intégrations Supabase."
+  },
+  "Skills": {
+    "label": "Compétences techniques",
+    "title": "Compétences que j’apporte à chaque projet",
+    "description": "Un ensemble équilibré de compétences frontend, backend, base de données et outils pour livrer des applications web modernes.",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "database": "Base de données",
+    "tools": "Outils"
+  },
+  "Projects": {
+    "label": "Portfolio",
+    "title": "Projets en vedette",
+    "description": "Applications web modernes et expériences numériques construites avec différentes technologies pour des cas d’usage réels.",
+    "imagePlaceholder": "Aperçu du projet",
+    "github": "GitHub",
+    "liveDemo": "Démo en ligne",
+    "items": {
+      "proximity": {
+        "title": "Proximity",
+        "description": "Authentification basée sur les rôles avec une stack Next.js moderne."
+      },
+      "mdclinic": {
+        "title": "MDClinic",
+        "description": "Site WordPress personnalisé réalisé avec ACF Pro et Polylang."
+      },
+      "educonnection": {
+        "title": "EduConnection",
+        "description": "Plateforme d’apprentissage WordPress conçue pour l’engagement des utilisateurs."
+      }
+    }
+  },
+  "Experience": {
+    "label": "Expérience",
+    "title": "Parcours professionnel",
+    "description": "Des rôles qui mettent en valeur mon expérience en développement et mon travail orienté service client.",
+    "job1": {
+      "company": "Proximity Agency",
+      "role": "Stagiaire Développeuse Web",
+      "period": "Janvier 2026 – Avril 2026"
+    },
+    "job2": {
+      "company": "Best Buy Canada",
+      "role": "Représentante du service client",
+      "period": "Novembre 2022 – Mars 2024"
+    },
+    "softSkills": [
+      "Support client",
+      "Communication",
+      "Collaboration d’équipe",
+      "Résolution de problèmes"
+    ]
+  },
+  "Education": {
+    "label": "Formation",
+    "title": "Formation",
+    "description": "Un parcours académique en informatique qui m’a permis de développer mes compétences en programmation, développement web et analyse.",
+    "items": {
+      "programmingAnalyst": {
+        "title": "Programmeuse Analyste",
+        "period": "2024 – 2026",
+        "description": "Diplôme obtenu en juin 2026"
+      },
+      "computerScienceDegree": {
+        "title": "Licence en Informatique",
+        "period": "2009 – 2012",
+        "description": "Diplôme obtenu en Tunisie"
+      },
+      "javaCertificate": {
+        "title": "Certificat français en Java",
+        "period": "2013",
+        "description": "Certificat en programmation Java"
+      }
+    }
+  },
+  "Contact": {
+    "label": "Contact",
+    "title": "Travaillons ensemble",
+    "description": "Contactez-moi pour vos projets, collaborations ou pour demander mon CV.",
+    "email": "Email",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "downloadResume": "Télécharger le CV",
+    "form": {
+      "name": "Nom",
+      "email": "Email",
+      "message": "Message",
+      "namePlaceholder": "Votre nom complet",
+      "emailPlaceholder": "votre.adresse@email.com",
+      "messagePlaceholder": "Parlez-moi de votre projet, de votre besoin ou de votre question...",
+      "submit": "Envoyer le message",
+      "success": "Votre message a été envoyé avec succès. Je vous répondrai dans les plus brefs délais.",
+      "error": "Une erreur est survenue lors de l'envoi. Veuillez réessayer.",
+      "required": "Ce champ est obligatoire.",
+      "invalidEmail": "Veuillez saisir une adresse email valide.",
+      "sending": "Envoi en cours...",
+      "messageTooLong": "Le message est trop long.",
+      "messageTooShort": "Le message doit contenir au moins 10 caractères.",
+      "rateLimited": "Trop de tentatives. Veuillez réessayer plus tard.",
+      "nameTooLong": "Le nom est trop long.",
+      "methodNotAllowed": "Méthode non autorisée."
+    }
+  },
+  "Footer": {
+    "role": "Développeuse Web",
+    "copyright": "© {year} Souhir. Tous droits réservés.",
+    "email": "Email",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "downloadResume": "Télécharger le CV"
+  }
+}

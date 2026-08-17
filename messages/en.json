@@ -1,0 +1,143 @@
+{
+  "Nav": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "education": "Education",
+    "projects": "Projects",
+    "experience": "Experience",
+    "contact": "Contact",
+    "toggleNavigation": "Toggle navigation menu"
+  },
+  "Language": {
+    "fr": "🇫🇷 Français",
+    "en": "🇬🇧 English",
+    "switchLabel": "Switch language"
+  },
+  "Hero": {
+    "intro": "Hi, I’m Souhir Zouari",
+    "title": "DÉVELOPPEUSE WEB",
+    "description": "I create modern, responsive and polished web experiences with clean code and thoughtful design. I help teams build reliable applications that perform smoothly across devices.",
+    "downloadResume": "Download Resume",
+    "contactMe": "Contact Me"
+  },
+  "About": {
+    "label": "About Me",
+    "title": "I am a Programming Analyst graduate passionate about building modern web applications.",
+    "description": "During my internship, I worked with React, Next.js, TypeScript, WordPress and Supabase to deliver polished, scalable and user-focused web experiences.",
+    "whatIDoTitle": "What I do",
+    "whatIDoDescription": "I build responsive websites, web apps and polished UI experiences using modern frontend tools.",
+    "internshipTitle": "Internship work",
+    "internshipDescription": "Hands-on experience with React, Next.js, TypeScript, WordPress and Supabase integrations."
+  },
+  "Skills": {
+    "label": "Technical Skills",
+    "title": "Skills I bring to every project",
+    "description": "A balanced set of frontend, backend, database and tooling skills for modern web application delivery.",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "database": "Database",
+    "tools": "Tools"
+  },
+  "Projects": {
+    "label": "Portfolio",
+    "title": "Featured Projects",
+    "description": "Modern web applications and digital experiences built with a range of technologies for real-world use cases.",
+    "imagePlaceholder": "Project Preview",
+    "github": "GitHub",
+    "liveDemo": "Live Demo",
+    "items": {
+      "proximity": {
+        "title": "Proximity",
+        "description": "Role-based authentication with a modern Next.js stack."
+      },
+      "mdclinic": {
+        "title": "MDClinic",
+        "description": "Custom WordPress site built with ACF Pro and Polylang."
+      },
+      "educonnection": {
+        "title": "EduConnection",
+        "description": "A WordPress learning platform designed for user engagement."
+      }
+    }
+  },
+  "Experience": {
+    "label": "Experience",
+    "title": "Professional Timeline",
+    "description": "Roles that highlight my development background and customer-facing work.",
+    "job1": {
+      "company": "Proximity Agency",
+      "role": "Web Developer Intern",
+      "period": "January 2026 – April 2026"
+    },
+    "job2": {
+      "company": "Best Buy Canada",
+      "role": "Customer Service Representative",
+      "period": "November 2022 – March 2024"
+    },
+    "softSkills": [
+      "Customer support",
+      "Communication",
+      "Team collaboration",
+      "Problem solving"
+    ]
+  },
+  "Education": {
+    "label": "Education",
+    "title": "Education",
+    "description": "An academic background in computer science that helped me develop my skills in programming, web development and analysis.",
+    "items": {
+      "programmingAnalyst": {
+        "title": "Programming Analyst",
+        "period": "2024 – 2026",
+        "description": "Diploma obtained in June 2026"
+      },
+      "computerScienceDegree": {
+        "title": "Bachelor's Degree in Computer Science",
+        "period": "2009 – 2012",
+        "description": "Diploma obtained in Tunisia"
+      },
+      "javaCertificate": {
+        "title": "French Java Certificate",
+        "period": "2013",
+        "description": "Certificate in Java programming"
+      }
+    }
+  },
+  "Contact": {
+    "label": "Contact",
+    "title": "Let’s work together",
+    "description": "Reach out for project inquiries, collaborations or to request my resume.",
+    "email": "Email",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "downloadResume": "Download Resume",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "message": "Message",
+      "namePlaceholder": "Your full name",
+      "emailPlaceholder": "your.email@example.com",
+      "messagePlaceholder": "Tell me about your project, your need, or your question...",
+      "submit": "Send Message",
+      "success": "Thank you for your message! I will get back to you as soon as possible.",
+      "error": "An error occurred while sending your message. Please try again.",
+      "required": "This field is required.",
+      "invalidEmail": "Please enter a valid email address.",
+      "sending": "Sending...",
+      "messageTooLong": "Your message is too long.",
+      "messageTooShort": "Your message must contain at least 10 characters.",
+      "rateLimited": "Too many attempts. Please try again later.",
+      "nameTooLong": "Your name is too long.",
+      "methodNotAllowed": "Method not allowed."
+    }
+  },
+  "Footer": {
+    "role": "Web Developer",
+    "copyright": "© {year} Souhir. All rights reserved.",
+    "email": "Email",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "downloadResume": "Download Resume"
+  }
+}
